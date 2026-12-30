@@ -974,7 +974,7 @@
                 <ul class="nav-links">
                     <li><a href="#destinations">Destinations</a></li>
                     <li><a href="#virtual-tour">Virtual Tour</a></li>
-                    <li><a href="#ai-recommendation">AI Guide</a></li>
+                    <li><a href="#trip-planner">Trip Planner</a></li>
                     <li><a href="#reviews">Reviews</a></li>
                     <li><a href="#weather">Weather</a></li>
                 </ul>
@@ -1001,7 +1001,7 @@
                 </p>
                 <div class="btn-group">
                     <a href="#destinations" class="btn btn-primary">Book a Launch</a>
-                    <a href="#ai-recommendation" class="btn btn-outline">Explore Packages</a>
+                    <a href="#trip-planner" class="btn btn-outline">Explore Packages</a>
                 </div>
                 <div class="hero-stats">
                     <div class="stat-item">
@@ -1025,12 +1025,12 @@
         </div>
     </section>
 
-    <!-- AI Recommendation Engine -->
-    <section id="ai-recommendation" class="section-padding ai-section">
+    <!-- Expedition Itinerary Planner -->
+    <section id="trip-planner" class="section-padding ai-section">
         <div class="container">
             <div class="text-center" style="text-align: center; margin-bottom: 40px;">
-                <h2 class="animate-in">AI <span class="text-gradient">Recommendation</span> Engine</h2>
-                <p class="animate-in">Tell our quantum core what you desire, and we will calculate the perfect itinerary.</p>
+                <h2 class="animate-in">Expedition <span class="text-gradient">Itinerary</span> Planner</h2>
+                <p class="animate-in">Select your travel atmosphere, gravity preference, and tier to match a curated mission route.</p>
             </div>
             <div class="ai-container">
                 <div class="glass-card animate-in">
@@ -1066,7 +1066,7 @@
                 </div>
                 <div class="glass-card ai-result-card animate-in" id="ai-result">
                     <div class="result-header">
-                        <span class="ai-badge"><span class="pulse"></span> Quantum Core Active</span>
+                        <span class="ai-badge"><span class="pulse"></span> Route Matrix Ready</span>
                         <span class="match-score">97%</span>
                     </div>
                     <div class="result-image" id="result-image" style="background-image: url('https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?q=80&w=1000&auto=format&fit=crop');"></div>
@@ -1075,8 +1075,9 @@
                         <p id="result-desc">A 7-day all-inclusive luxury retreat in the Olympus Mons Observation Deck. Includes rover safari, private hab-dome, and Martian wine tasting.</p>
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
                             <span class="price-tag" id="result-price">2,500 credits</span>
-                            <button class="btn btn-outline" style="padding: 10px 20px; font-size: 0.7rem;">Book Now</button>
+                            <button class="btn btn-outline" id="book-launch-btn" onclick="bookSelectedTrip()" style="padding: 10px 20px; font-size: 0.7rem;">Book Now</button>
                         </div>
+                        <p id="booking-confirm" style="display:none; margin-top: 10px; font-size: 0.85rem; color: var(--cyan);"></p>
                     </div>
                 </div>
             </div>
@@ -1092,7 +1093,7 @@
             </div>
             <div class="destinations-grid">
                 <div class="destination-card animate-in">
-                    <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1614728423169-3f65fd723619?q=80&w=800&auto=format&fit=crop');"></div>
+                    <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?q=80&w=800&auto=format&fit=crop');"></div>
                     <div class="card-overlay">
                         <span class="planet-tag">Sector A1</span>
                         <h3>Mars Colony</h3>
@@ -1253,32 +1254,32 @@
                     <p>Redefining luxury beyond the stars. Safe, immersive, and unforgettable journeys to the final frontier.</p>
                 </div>
                 <div class="footer-links">
-                    <h4>Company</h4>
+                    <h4>Explore</h4>
                     <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Careers</a></li>
-                        <li><a href="#">Press</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#virtual-tour">360° Virtual Tour</a></li>
+                        <li><a href="#trip-planner">Trip Planner</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
-                    <h4>Support</h4>
+                    <h4>Mission Tools</h4>
                     <ul>
-                        <li><a href="#">Help Center</a></li>
-                        <li><a href="#">Safety Protocols</a></li>
-                        <li><a href="#">Cancellation</a></li>
+                        <li><a href="#reviews">Guest Reviews</a></li>
+                        <li><a href="#suit-fit">Spacesuit Fit</a></li>
+                        <li><a href="#weather">Weather Telemetry</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
-                    <h4>Legal</h4>
+                    <h4>Developer</h4>
                     <ul>
-                        <li><a href="#">Terms of Service</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Galactic Compliance</a></li>
+                        <li><a href="https://github.com/yadavnee" target="_blank" rel="noopener">GitHub · yadavnee</a></li>
+                        <li><a href="https://www.linkedin.com/in/neeraj-yadav-a53a84458/" target="_blank" rel="noopener">LinkedIn · Neeraj Yadav</a></li>
+                        <li><a href="mailto:neerajjyadavv11@gmail.com">neerajjyadavv11@gmail.com</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2084 CosmoTrips Intergalactic. All rights reserved.</p>
+                <p>&copy; 2026 CosmoTrips · Built by <a href="https://github.com/yadavnee" target="_blank" rel="noopener" style="color: var(--cyan);">Neeraj Yadav</a> (B.Sc. Computer Science, Mumbai)</p>
             </div>
         </div>
     </footer>
@@ -1399,10 +1400,18 @@
                 title: 'Jupiter Aerostat Cloud City',
                 desc: 'Live among the clouds in a floating metropolis. High-G training required. Breathtaking views of the Great Red Spot.',
                 price: '6,000 credits',
-                img: 'https://images.unsplash.com/photo-1614730341194-75c60740a070?q=80&w=1000&auto=format&fit=crop',
+                img: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1000&auto=format&fit=crop',
                 match: '89%'
             }
         ];
+
+        function bookSelectedTrip() {
+            const title = document.getElementById('result-title').innerText;
+            const price = document.getElementById('result-price').innerText;
+            const note = document.getElementById('booking-confirm');
+            note.style.display = 'block';
+            note.innerText = `Reservation queued for "${title}" (${price}).`;
+        }
 
         function recommendTrip() {
             const vibe = document.getElementById('vibe').value;
